@@ -1,0 +1,12 @@
+[project]
+name = "asr_data_processing"
+version = "0.0.1"
+requires-python = "~=3.12.0"
+dependencies = [
+    "pydub",
+    "mutagen",
+    "pandas",
+    "soundfile",
+    "numpy",
+    "scipy"
+]
